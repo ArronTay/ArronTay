@@ -8,16 +8,6 @@ I dabble in code to make computers more useful and to have fun building things. 
 
 ---
 
-### 🛠️ Languages & Tools
-
-<!-- Tech Stack Badges -->
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-
----
-
 ### 📊 Stats & Challenges
 
 <!-- Your Codewars Badge -->
@@ -27,8 +17,9 @@ I dabble in code to make computers more useful and to have fun building things. 
 
 <br/><br/>
 
-<!-- GitHub Stats (Using generic ArronTay - if this is not your exact GH username, these stats won't load, remove if needed) -->
-<img src="https://github-readme-stats.vercel.app/api?username=ArronTay&show_icons=true&theme=dracula&hide_border=true" height="150" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArronTay&layout=compact&theme=dracula&hide_border=true" height="150" alt="Top Languages" />
+### 🛠️ Tech Stack
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,dart,flutter,c,git,vscode,linux&theme=dark" />
+</a>
 
 </div>
